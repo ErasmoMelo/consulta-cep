@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta de CEP</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      padding-top: 60px;
+    }
+    .container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 8px;
+      width: 350px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+    h1 {
+      font-size: 22px;
+      text-align: center;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      box-sizing: border-box;
+      font-size: 16px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:disabled {
+      background-color: #94a3b8;
+      cursor: not-allowed;
+    }
+    #mensagem {
+      margin-top: 15px;
+      text-align: center;
+    }
+    .erro { color: #dc2626; }
+    .carregando { color: #555; }
+    #resultado p {
+      margin: 6px 0;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Consulta de CEP</h1>
+
+    <input type="text" id="cep" placeholder="Digite o CEP (ex: 58200-000)">
+    <button id="btnConsultar">Consultar</button>
+
+    <div id="mensagem"></div>
+
+    <div id="resultado"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
